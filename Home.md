@@ -1,0 +1,4 @@
+#**User Surveys**#
+
+The benefit of user surveys becomes apparent very quickly once using them. Users from all over the country, and of different age groups, helped me to discover common experience and perception about wearable technology. The most difficult aspect of this checkpoint is knowing if the individual questions were crafted well enough to make an effective survey. Though this seems like a cursory pass at the question of whether there is a barrier of entry for people into the wearables market, a lot of valuable data was gathered. Synthesis of the data showed interesting correlations. 
+First of all, it is important to point out that 100% of participants stated that they would 
